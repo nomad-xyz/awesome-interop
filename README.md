@@ -121,6 +121,7 @@ Find a gig in the interoperability space!
 
 # Tools
 
+- [Bitpont](https://www.bitpont.com/bridge/) - Interface for comparing third-party bridge quotes and tracking transfers across Solana and EVM networks
 - [Dora](https://www.ondora.xyz/) - Cross-chain focused block explorer
 - [Foundry](https://getfoundry.sh) - Testing framework that supports cross-chain
 
