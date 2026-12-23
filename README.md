@@ -40,6 +40,7 @@ Links to projects, guides, articles, videos and any related content.
 - [LayerZero](https://layerzero.gitbook.io/docs/) - Generalised cross-chain message passing
 - [Multichain](https://docs.multichain.org/getting-started/introduction) - Generalised cross-chain message passing
 - [Synapse](https://docs.synapseprotocol.com/) - Swaps
+- [VIA Labs](https://developer.vialabs.tech/docs/) - Generalised cross-chain message passing
 - [Wormhole](https://book.wormholenetwork.com/) - Generalised cross-chain message passing
 - [Hop](https://docs.hop.exchange/) - L2 <-> L1 swaps
 - [Router Protocol](https://docs.routerprotocol.com/whitepaper/abstract) - Generalised cross-chain message passing
